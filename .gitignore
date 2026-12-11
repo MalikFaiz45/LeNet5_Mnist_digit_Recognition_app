@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained model artifacts (uncomment if you want to publish model)
+best_lenet5.keras
+
+
+# Environment/secrets
+.env
