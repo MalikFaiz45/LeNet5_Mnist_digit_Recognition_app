@@ -1,5 +1,5 @@
 # LeNet-5 MNIST Digit Recognition
-
+<a href="https://digit-recognition-cv.streamlit.app/" target="_blank" rel="noopener noreferrer">Open Live Demo</a>
 A learning project based on the uploaded Colab notebook. It trains a LeNet-5-style CNN on MNIST and provides a Streamlit interface for grayscale digit-image inference.
 
 ## Project contents
